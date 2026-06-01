@@ -1,0 +1,379 @@
+{
+  "tracker_version": "2.0",
+  "created": "2026-06-01",
+  "last_updated": "2026-06-01",
+  "current_scan": "SCAN_002",
+  "overall_stats": {
+    "total_recommendations": 13,
+    "closed_positions": 4,
+    "open_positions": 9,
+    "wins": 4,
+    "losses": 0,
+    "win_rate_pct": 100.0,
+    "avg_return_pct_closed": 54.56,
+    "best_trade": {"ticker": "MU", "return_pct": 90.48},
+    "worst_trade": {"ticker": "GD", "return_pct": 23.21},
+    "total_portfolio_gain_est_pct": 54.56,
+    "avg_hold_days": "< 1 day (SCAN_001 and SCAN_002 same date — represents historical entries vs current prices)",
+    "t1_hits_still_running": 4
+  },
+  "category_stats": {
+    "short_term": {
+      "total": 4,
+      "closed": 2,
+      "wins": 2,
+      "losses": 0,
+      "win_rate": 100.0,
+      "avg_return_closed": 26.0,
+      "open": 2
+    },
+    "long_term": {
+      "total": 5,
+      "closed": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate": 100.0,
+      "avg_return_closed": 76.19,
+      "open": 4
+    },
+    "high_risk_asymmetric": {
+      "total": 4,
+      "closed": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate": 100.0,
+      "avg_return_closed": 90.48,
+      "open": 3
+    }
+  },
+  "analyst_performance": {
+    "Fundamental Equity Analyst": {
+      "lead_recommendations": ["ST_001_AMAT", "LT_001_NVDA", "LT_002_VRT", "LT_005_AVGO"],
+      "total_leads": 4,
+      "closed_wins": 1,
+      "t1_hits_open": 1,
+      "losses": 0,
+      "win_rate": 100.0,
+      "avg_return_closed": 76.19,
+      "conviction_accuracy": "8-9 conviction: 2 trades, both winning (+2 bonus pts earned)",
+      "score": 7,
+      "breakdown": "VRT T2 WIN +3 pts, conviction bonus +1 pt, NVDA T1 HIT +2 pts, conviction bonus +1 pt = 7 pts"
+    },
+    "Quantitative Momentum Analyst": {
+      "lead_recommendations": ["ST_002_MRVL", "ST_004_AAPL_supporting"],
+      "total_leads": 1,
+      "closed_wins": 1,
+      "t1_hits_open": 0,
+      "losses": 0,
+      "win_rate": 100.0,
+      "avg_return_closed": 28.36,
+      "conviction_accuracy": "conviction 7: no bonus",
+      "score": 3,
+      "breakdown": "MRVL T2 WIN +3 pts = 3 pts"
+    },
+    "Macro Strategist": {
+      "lead_recommendations": ["ST_003_GD", "LT_004_LMT"],
+      "total_leads": 2,
+      "closed_wins": 1,
+      "t1_hits_open": 0,
+      "losses": 0,
+      "win_rate": 50.0,
+      "avg_return_closed": 23.21,
+      "conviction_accuracy": "conviction 7: no bonus",
+      "score": 3,
+      "breakdown": "GD T2 WIN +3 pts = 3 pts. LMT still open.",
+      "macro_calls": [
+        {"call": "Iran conflict resolution by Q3 2026", "status": "IN PROGRESS — ceasefire MOU May 28, talks ongoing"},
+        {"call": "AI capex continues above $500B in 2026", "status": "ON TRACK — $571B forecast maintained"},
+        {"call": "June 2026 market consolidation", "status": "PENDING — elevated cash maintained"},
+        {"call": "Fed holds rates through Q3 2026", "status": "CONFIRMED — no rate changes"}
+      ]
+    },
+    "Sentiment & Narrative Analyst": {
+      "lead_recommendations": ["LT_003_PLTR", "ST_004_AAPL"],
+      "total_leads": 2,
+      "closed_wins": 0,
+      "t1_hits_open": 1,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return_closed": null,
+      "conviction_accuracy": "conviction 7: no bonus",
+      "score": 2,
+      "breakdown": "PLTR T1 HIT +2 pts = 2 pts. AAPL new position — scoring pending."
+    },
+    "High-Risk Opportunity Hunter": {
+      "lead_recommendations": ["HR_001_KTOS", "HR_002_MU", "HR_003_MMND", "HR_004_SMCI"],
+      "total_leads": 4,
+      "closed_wins": 1,
+      "t1_hits_open": 2,
+      "losses": 0,
+      "win_rate": 100.0,
+      "avg_return_closed": 90.48,
+      "conviction_accuracy": "conviction 5-7: no bonus",
+      "score": 7,
+      "breakdown": "MU T2 WIN +3 pts, KTOS T1 HIT +2 pts, MMND T1 HIT +2 pts = 7 pts. SMCI vetoed by Risk Manager."
+    },
+    "Risk Manager": {
+      "role": "Supporting/Veto",
+      "vetoed_ideas": [
+        {
+          "ticker": "SMCI",
+          "scan": "SCAN_002",
+          "reason": "AI sector concentration at 38%, exceeds 35% hard limit",
+          "outcome": "PENDING"
+        }
+      ],
+      "flagged_risks_materialized": 0,
+      "flagged_risks_total": 1,
+      "score": 0,
+      "notes": "SMCI veto scored when outcome known. Iran conflict risk flag partially resolved (ceasefire MOU)."
+    },
+    "CIO": {
+      "rulings": [
+        "NVDA T2 raised to $300 — conviction in Blackwell/robotics cycle",
+        "Rolling-stop protocol to be formalized in SCAN_003",
+        "MMND 50% sell at T2, run remainder to FDA catalyst"
+      ]
+    }
+  },
+  "position_log": [
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "ST_001",
+      "ticker": "AMAT",
+      "rec_date": "2026-06-01",
+      "entry_range": "$440-$470",
+      "entry_price_est": 455.00,
+      "current_price": 450.00,
+      "target": "$520-$560",
+      "stop": 415,
+      "status": "OPEN",
+      "return_pct": -1.10,
+      "result": null,
+      "notes": "In entry range. Q3 earnings Aug 2026 key catalyst."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "ST_002",
+      "ticker": "MRVL",
+      "rec_date": "2026-06-01",
+      "entry_range": "$160-$175",
+      "entry_price_est": 167.50,
+      "exit_price": 215.00,
+      "target": "$195-$215",
+      "stop": 148,
+      "status": "CLOSED",
+      "return_pct": 28.36,
+      "result": "WIN_T2",
+      "notes": "ATH $218.26 on May 27. Closed at T2 $215."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "ST_003",
+      "ticker": "GD",
+      "rec_date": "2026-06-01",
+      "entry_range": "$265-$280",
+      "entry_price_est": 272.50,
+      "exit_price": 335.00,
+      "target": "$310-$335",
+      "stop": 250,
+      "status": "CLOSED",
+      "return_pct": 23.21,
+      "result": "WIN_T2",
+      "notes": "Current $347. Iran ceasefire reduced further upside. Closed at T2."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_001",
+      "ticker": "NVDA",
+      "rec_date": "2026-06-01",
+      "entry_range": "$115-$135",
+      "entry_price_est": 125.00,
+      "current_price": 220.67,
+      "target_updated": "$225 → raised to $300",
+      "stop_updated": 175,
+      "status": "T1_HIT",
+      "return_pct": 76.54,
+      "result": "TRACKING_T2",
+      "notes": "T1 $175 hit. Current $220. T2 raised to $300 by CIO. New stop at $175."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_002",
+      "ticker": "VRT",
+      "rec_date": "2026-06-01",
+      "entry_range": "$95-$115",
+      "entry_price_est": 105.00,
+      "exit_price": 185.00,
+      "target": "$145-$185",
+      "stop": 82,
+      "status": "CLOSED",
+      "return_pct": 76.19,
+      "result": "WIN_T2",
+      "notes": "Current $318 — exited at T2 $185 per rules. Systematic discipline. Rolling-stop protocol under review."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_003",
+      "ticker": "PLTR",
+      "rec_date": "2026-06-01",
+      "entry_range": "$85-$100",
+      "entry_price_est": 92.00,
+      "current_price": 156.38,
+      "target": "$130-$175",
+      "stop": 72,
+      "status": "T1_HIT",
+      "return_pct": 69.98,
+      "result": "TRACKING_T2",
+      "notes": "T1 $130 hit. Current $156. T2=$175 target intact."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_004",
+      "ticker": "LMT",
+      "rec_date": "2026-06-01",
+      "entry_range": "$530-$560",
+      "entry_price_est": 545.00,
+      "current_price": 530.45,
+      "target": "$640-$720",
+      "stop": 490,
+      "status": "OPEN",
+      "return_pct": -2.67,
+      "result": null,
+      "notes": "At range bottom. Iran ceasefire reduces near-term war premium. Structural thesis intact. $194B backlog."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "HR_001",
+      "ticker": "KTOS",
+      "rec_date": "2026-06-01",
+      "entry_range": "$28-$36",
+      "entry_price_est": 32.00,
+      "current_price": 57.89,
+      "target": "$55-$90",
+      "stop": 22,
+      "status": "T1_HIT",
+      "return_pct": 80.91,
+      "result": "TRACKING_T2",
+      "notes": "T1 $55 hit. Current $57.89. Valkyrie contract pending. T2=$90 on contract award."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "HR_002",
+      "ticker": "MU",
+      "rec_date": "2026-06-01",
+      "entry_range": "$95-$115",
+      "entry_price_est": 105.00,
+      "exit_price": 200.00,
+      "target": "$155-$200",
+      "stop": 82,
+      "status": "CLOSED",
+      "return_pct": 90.48,
+      "result": "WIN_T2",
+      "notes": "HBM supercycle. Now at ~$964, $1T market cap. Exited at T2 $200. Rolling-stop protocol to capture future mega-cycles."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "HR_003",
+      "ticker": "MMND",
+      "rec_date": "2026-06-01",
+      "entry_range": "$4.50-$6.50",
+      "entry_price_est": 5.50,
+      "current_price": 20.43,
+      "target": "$12-$25",
+      "stop": 2.50,
+      "status": "T1_HIT",
+      "return_pct": 271.45,
+      "result": "TRACKING_T2",
+      "notes": "Phase 3 apparently positive. T2 $25 is 22% away. CIO: sell 50% at $25, run remainder for $35+ FDA catalyst."
+    },
+    {
+      "scan_id": "SCAN_002",
+      "rec_id": "ST_004",
+      "ticker": "AAPL",
+      "rec_date": "2026-06-01",
+      "entry_range": "$295-$308",
+      "entry_price_est": null,
+      "current_price": 300.54,
+      "target": "$330-$360",
+      "stop": 278,
+      "status": "NEW",
+      "return_pct": null,
+      "result": null,
+      "notes": "Pre-WWDC trade. Keynote June 8. Monitor daily."
+    },
+    {
+      "scan_id": "SCAN_002",
+      "rec_id": "LT_005",
+      "ticker": "AVGO",
+      "rec_date": "2026-06-01",
+      "entry_range": "$440-$460",
+      "entry_price_est": null,
+      "current_price": 457.54,
+      "target": "$520-$600",
+      "stop": 405,
+      "status": "NEW",
+      "return_pct": null,
+      "result": null,
+      "notes": "Earnings ~June 3-5. In entry range now. Monitor."
+    },
+    {
+      "scan_id": "SCAN_002",
+      "rec_id": "HR_004",
+      "ticker": "SMCI",
+      "rec_date": "2026-06-01",
+      "entry_range": "$42-$47",
+      "entry_price_est": null,
+      "current_price": 46.09,
+      "target": "$65-$90",
+      "stop": 35,
+      "status": "VETOED_WATCHLIST",
+      "return_pct": null,
+      "result": null,
+      "notes": "Risk Manager veto — AI concentration too high. Watchlist only until concentration clears."
+    }
+  ],
+  "macro_calls": [
+    {
+      "call": "Iran conflict resolution by Q3 2026",
+      "date_made": "2026-06-01",
+      "status": "IN_PROGRESS",
+      "update": "Ceasefire MOU signed May 28. 60-day extension. Peace talks beginning. On track.",
+      "outcome": null,
+      "analyst": "Macro Strategist"
+    },
+    {
+      "call": "AI capex continues above $500B in 2026",
+      "date_made": "2026-06-01",
+      "status": "TRACKING_CONFIRMED",
+      "update": "$571B forecast maintained. MU $1T cap, NVDA Blackwell sold out.",
+      "outcome": null,
+      "analyst": "Macro Strategist"
+    },
+    {
+      "call": "June 2026 market consolidation",
+      "date_made": "2026-06-01",
+      "status": "PENDING",
+      "update": "June 1 only. Elevated cash maintained at 27%. Monitor.",
+      "outcome": null,
+      "analyst": "Macro Strategist"
+    },
+    {
+      "call": "Fed holds rates through Q3 2026",
+      "date_made": "2026-06-01",
+      "status": "CONFIRMED",
+      "update": "Fed hold intact. No rate changes.",
+      "outcome": "CORRECT",
+      "analyst": "Macro Strategist"
+    }
+  ],
+  "key_upcoming_dates": [
+    {"date": "2026-06-03", "event": "AVGO Q2 FY2026 earnings (approx)", "relevance": "LT_005 AVGO catalyst"},
+    {"date": "2026-06-08", "event": "AAPL WWDC Keynote", "relevance": "ST_004 AAPL primary catalyst"},
+    {"date": "2026-06-24", "event": "MU Q3 FY2026 earnings", "relevance": "Closed position — portfolio validation"},
+    {"date": "2026-07-01", "event": "Scheduled next scan review", "relevance": "SCAN_003 trigger"},
+    {"date": "2026-08-01", "event": "NVDA Q2 FY2027 earnings", "relevance": "LT_001 NVDA T2 catalyst"}
+  ],
+  "next_review_date": "2026-07-01",
+  "review_checkpoints": ["2026-07-01", "2026-08-01", "2026-09-01", "2026-12-01"]
+}

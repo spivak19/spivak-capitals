@@ -1,0 +1,291 @@
+{
+  "tracker_version": "1.0",
+  "created": "2026-06-01",
+  "last_updated": "2026-06-01",
+  "overall_stats": {
+    "total_recommendations": 10,
+    "closed_positions": 0,
+    "open_positions": 10,
+    "wins": 0,
+    "losses": 0,
+    "win_rate_pct": null,
+    "avg_return_pct": null,
+    "total_return_pct": null,
+    "best_trade": null,
+    "worst_trade": null,
+    "avg_hold_days": null
+  },
+  "category_stats": {
+    "short_term": {
+      "total": 3,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null
+    },
+    "long_term": {
+      "total": 4,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null
+    },
+    "high_risk_asymmetric": {
+      "total": 3,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null
+    }
+  },
+  "analyst_performance": {
+    "Fundamental Equity Analyst": {
+      "lead_recommendations": ["ST_001_AMAT", "LT_001_NVDA", "LT_002_VRT"],
+      "total_leads": 3,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null,
+      "conviction_accuracy": null,
+      "score": 0
+    },
+    "Quantitative Momentum Analyst": {
+      "lead_recommendations": ["ST_002_MRVL"],
+      "total_leads": 1,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null,
+      "conviction_accuracy": null,
+      "score": 0
+    },
+    "Macro Strategist": {
+      "lead_recommendations": ["ST_003_GD", "LT_004_LMT"],
+      "total_leads": 2,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null,
+      "conviction_accuracy": null,
+      "score": 0
+    },
+    "Sentiment & Narrative Analyst": {
+      "lead_recommendations": ["LT_003_PLTR"],
+      "total_leads": 1,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null,
+      "conviction_accuracy": null,
+      "score": 0
+    },
+    "High-Risk Opportunity Hunter": {
+      "lead_recommendations": ["HR_001_KTOS", "HR_002_MU", "HR_003_MMND"],
+      "total_leads": 3,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "avg_return": null,
+      "conviction_accuracy": null,
+      "score": 0
+    },
+    "Risk Manager": {
+      "role": "Supporting/Veto",
+      "vetoed_ideas": [],
+      "flagged_risks_materialized": 0,
+      "flagged_risks_total": 0,
+      "accuracy": null
+    },
+    "Catalyst Analyst": {
+      "role": "Supporting",
+      "catalysts_identified": 18,
+      "catalysts_triggered": 0,
+      "catalysts_accurate": 0,
+      "timing_accuracy": null
+    }
+  },
+  "position_log": [
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "ST_001",
+      "ticker": "AMAT",
+      "rec_date": "2026-06-01",
+      "entry_range": "$440-$470",
+      "target": "$520-$560",
+      "stop": "$415",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Watch Q3 FY2026 earnings August 2026"
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "ST_002",
+      "ticker": "MRVL",
+      "rec_date": "2026-06-01",
+      "entry_range": "$160-$175",
+      "target": "$195-$215",
+      "stop": "$148",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Earnings May 27 just passed – check if beat/miss"
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "ST_003",
+      "ticker": "GD",
+      "rec_date": "2026-06-01",
+      "entry_range": "$265-$280",
+      "target": "$310-$335",
+      "stop": "$250",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Monitor Iran peace deal news daily"
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_001",
+      "ticker": "NVDA",
+      "rec_date": "2026-06-01",
+      "entry_range": "$115-$135",
+      "target": "$175-$225",
+      "stop": "$100",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Core AI infrastructure hold. 12-24mo thesis."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_002",
+      "ticker": "VRT",
+      "rec_date": "2026-06-01",
+      "entry_range": "$95-$115",
+      "target": "$145-$185",
+      "stop": "$82",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Power/cooling data center bottleneck play"
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_003",
+      "ticker": "PLTR",
+      "rec_date": "2026-06-01",
+      "entry_range": "$85-$100",
+      "target": "$130-$175",
+      "stop": "$72",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "85% Q1 revenue growth. Watch for valuation risk."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "LT_004",
+      "ticker": "LMT",
+      "rec_date": "2026-06-01",
+      "entry_range": "$530-$560",
+      "target": "$640-$720",
+      "stop": "$490",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "$194B backlog. Multi-year defense tailwind."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "HR_001",
+      "ticker": "KTOS",
+      "rec_date": "2026-06-01",
+      "entry_range": "$28-$36",
+      "target": "$55-$90",
+      "stop": "$22",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Max 3% allocation. Valkyrie contract binary."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "HR_002",
+      "ticker": "MU",
+      "rec_date": "2026-06-01",
+      "entry_range": "$95-$115",
+      "target": "$155-$200",
+      "stop": "$82",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Earnings June 2026. HBM AI cycle play."
+    },
+    {
+      "scan_id": "SCAN_001",
+      "rec_id": "HR_003",
+      "ticker": "MMND",
+      "rec_date": "2026-06-01",
+      "entry_range": "$4.50-$6.50",
+      "target": "$12-$25",
+      "stop": "$2.50",
+      "status": "OPEN",
+      "entry_price": null,
+      "exit_price": null,
+      "return_pct": null,
+      "result": null,
+      "notes": "Max 1-2% allocation. Phase 3 data IMMINENT. True binary."
+    }
+  ],
+  "macro_calls": [
+    {
+      "call": "Iran conflict resolution by Q3 2026",
+      "date_made": "2026-06-01",
+      "date_resolved": null,
+      "outcome": null,
+      "analyst": "Macro Strategist"
+    },
+    {
+      "call": "AI capex continues above $500B in 2026",
+      "date_made": "2026-06-01",
+      "date_resolved": null,
+      "outcome": null,
+      "analyst": "Macro Strategist"
+    },
+    {
+      "call": "June 2026 market consolidation (historically weak midterm month)",
+      "date_made": "2026-06-01",
+      "date_resolved": null,
+      "outcome": null,
+      "analyst": "Macro Strategist"
+    },
+    {
+      "call": "Fed holds rates through Q3 2026",
+      "date_made": "2026-06-01",
+      "date_resolved": null,
+      "outcome": null,
+      "analyst": "Macro Strategist"
+    }
+  ],
+  "next_review_date": "2026-07-01",
+  "review_checkpoints": ["2026-07-01", "2026-08-01", "2026-09-01", "2026-12-01"]
+}

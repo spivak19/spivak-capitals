@@ -1,0 +1,303 @@
+{
+  "scan_date": "2026-06-01",
+  "scan_id": "SCAN_002",
+  "macro_context": {
+    "market_regime": "Bull market, 4th year. S&P500 at ATH. Iran ceasefire MOU signed May 28 — peace talks ongoing. AI supercycle unabated.",
+    "key_events": [
+      "US-Iran ceasefire MOU signed May 28, 2026 — 60-day extension, formal peace talks beginning",
+      "Brent crude ~$97/barrel — elevated but declining from war peak",
+      "AAPL WWDC June 8-12 — major AI catalyst upcoming",
+      "MU Q3 FY2026 earnings June 24",
+      "AVGO Q2 FY2026 earnings ~June 3-5"
+    ],
+    "key_risks": [
+      "Iran peace deal stalling — mixed signals from Trump administration",
+      "Oil elevated at $97 — Hormuz risk still priced in",
+      "June seasonal weakness in midterm years",
+      "AI sector concentration at 38% — near portfolio limit",
+      "AMD/Broadcom institutional consensus diverging from price action"
+    ],
+    "key_tailwinds": [
+      "WWDC AI narrative catalyst",
+      "AI capex $571B+ in 2026 on track",
+      "MU HBM supercycle — $1T market cap achieved",
+      "NVDA Blackwell sold out",
+      "Iran de-escalation removing tail risk"
+    ],
+    "interest_rate_regime": "Hold — Fed inactive through Q3 2026",
+    "sentiment": "Constructive with caution. June historically weak. Elevated cash reserve at 27%."
+  },
+  "closed_positions": [
+    {
+      "id": "ST_002",
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "entry_price_est": 167.50,
+      "exit_price": 215.00,
+      "exit_type": "T2 HIT",
+      "return_pct": 28.36,
+      "result": "WIN",
+      "scan_opened": "SCAN_001",
+      "scan_closed": "SCAN_002",
+      "lead_analyst": "Quantitative Momentum Analyst",
+      "conviction_at_open": 7,
+      "analyst_points": 3,
+      "notes": "ATH $218.26 on May 27 touched T2 ($215). Stock currently ~$204 post-ATH. Systematic close at T2."
+    },
+    {
+      "id": "ST_003",
+      "ticker": "GD",
+      "company": "General Dynamics",
+      "entry_price_est": 272.50,
+      "exit_price": 335.00,
+      "exit_type": "T2 HIT",
+      "return_pct": 23.21,
+      "result": "WIN",
+      "scan_opened": "SCAN_001",
+      "scan_closed": "SCAN_002",
+      "lead_analyst": "Macro Strategist",
+      "conviction_at_open": 7,
+      "analyst_points": 3,
+      "notes": "Current price $347, well above T2 $335. Iran ceasefire reduces further upside. Close at T2. Good timing."
+    },
+    {
+      "id": "LT_002",
+      "ticker": "VRT",
+      "company": "Vertiv Holdings",
+      "entry_price_est": 105.00,
+      "exit_price": 185.00,
+      "exit_type": "T2 HIT",
+      "return_pct": 76.19,
+      "result": "WIN",
+      "scan_opened": "SCAN_001",
+      "scan_closed": "SCAN_002",
+      "lead_analyst": "Fundamental Equity Analyst",
+      "conviction_at_open": 8,
+      "analyst_points": 4,
+      "conviction_bonus": 1,
+      "notes": "MASSIVE winner. Stock now at $318 — we exited at T2 $185. Conviction bonus earned (score 8). Discipline maintained but rolling-stop protocol under review for mega-cycle names."
+    },
+    {
+      "id": "HR_002",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "entry_price_est": 105.00,
+      "exit_price": 200.00,
+      "exit_type": "T2 HIT",
+      "return_pct": 90.48,
+      "result": "WIN",
+      "scan_opened": "SCAN_001",
+      "scan_closed": "SCAN_002",
+      "lead_analyst": "High-Risk Opportunity Hunter",
+      "conviction_at_open": 7,
+      "analyst_points": 3,
+      "notes": "HBM supercycle exceeded all expectations. Stock now at ~$964, $1T market cap. Exited at T2 $200 per rules. Rolling-stop protocol to be formalized in SCAN_003 to capture extended cycles."
+    }
+  ],
+  "open_positions": [
+    {
+      "id": "ST_001",
+      "ticker": "AMAT",
+      "company": "Applied Materials",
+      "category": "Short-Term Trade",
+      "horizon": "4-8 weeks",
+      "status": "OPEN",
+      "current_price": 450.00,
+      "entry_range": "$440-$470",
+      "t1": 520,
+      "t2": 560,
+      "stop": 415,
+      "return_vs_midpoint": -1.1,
+      "notes": "In entry range. Q3 FY2026 earnings August 2026 remains key catalyst. Hold."
+    },
+    {
+      "id": "LT_001",
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "category": "Long-Term Investment",
+      "horizon": "12-24 months",
+      "status": "T1_HIT",
+      "current_price": 220.67,
+      "entry_range": "$115-$135",
+      "t1": 175,
+      "t2_original": 225,
+      "t2_updated": 300,
+      "t3": null,
+      "stop_updated": 175,
+      "notes": "T1 hit. T2 of $225 is 2% away. CIO ruling: raise T2 to $300, make T1 ($175) the new stop floor. Blackwell/robotics thesis intact for 24-month horizon."
+    },
+    {
+      "id": "LT_003",
+      "ticker": "PLTR",
+      "company": "Palantir Technologies",
+      "category": "Long-Term Investment",
+      "horizon": "12-36 months",
+      "status": "T1_HIT",
+      "current_price": 156.38,
+      "entry_range": "$85-$100",
+      "t1": 130,
+      "t2": 175,
+      "stop": 72,
+      "notes": "T1 hit. On track to T2 $175. Q2 2026 earnings August expected strong. 85% revenue growth thesis intact."
+    },
+    {
+      "id": "LT_004",
+      "ticker": "LMT",
+      "company": "Lockheed Martin",
+      "category": "Long-Term Investment",
+      "horizon": "12-24 months",
+      "status": "OPEN",
+      "current_price": 530.45,
+      "entry_range": "$530-$560",
+      "t1": 640,
+      "t2": 720,
+      "stop": 490,
+      "notes": "At bottom of entry range. Iran ceasefire reduces near-term war premium. Structural defense thesis intact. $194B backlog. Hold with vigilance."
+    },
+    {
+      "id": "HR_001",
+      "ticker": "KTOS",
+      "company": "Kratos Defense",
+      "category": "High-Risk Asymmetric",
+      "horizon": "3-18 months",
+      "status": "T1_HIT",
+      "current_price": 57.89,
+      "entry_range": "$28-$36",
+      "t1": 55,
+      "t2": 90,
+      "stop": 22,
+      "notes": "T1 hit. Valkyrie contract decision still pending. T2 $90 achievable on contract award. Hold at 3% max."
+    },
+    {
+      "id": "HR_003",
+      "ticker": "MMND",
+      "company": "MindMed",
+      "category": "High-Risk Asymmetric",
+      "horizon": "3-9 months",
+      "status": "T1_HIT",
+      "current_price": 20.43,
+      "entry_range": "$4.50-$6.50",
+      "t1": 12,
+      "t2": 25,
+      "stop": 2.50,
+      "notes": "Phase 3 apparently positive (price confirms). T2 $25 is 22% away. Risk Manager recommends: sell 50% at T2, run remainder to $35+ FDA filing catalyst. Max 1-2% position maintained."
+    }
+  ],
+  "new_recommendations": {
+    "short_term": [
+      {
+        "id": "ST_004",
+        "ticker": "AAPL",
+        "company": "Apple Inc.",
+        "category": "Short-Term Trade",
+        "horizon": "2-5 weeks",
+        "thesis": "WWDC June 8-12 is the AI narrative reset catalyst for Apple. iOS 27 features a rebuilt Siri, on-device inference, and Apple-as-AI-OS positioning. Melius Research raised PT to $385 ahead of event. 2B+ installed base devices = largest AI distribution platform on earth. Market has underrated Apple AI — WWDC resolves this.",
+        "bull_case": "iOS 27 AI features compelling. iPhone 17 upgrade cycle pulled forward. Enterprise AI adoption. Multiple expands from ~30x to 35x forward earnings → $340-375.",
+        "bear_case": "Siri overhaul underwhelms. Sell-the-news. China restrictions. Google/OpenAI already far ahead — narrative fails to take hold.",
+        "catalysts": ["WWDC Keynote June 8 2026", "iOS 27 developer reception", "iPhone 17 pre-order data Sept 2026", "Intel foundry deal announcement"],
+        "risks": ["Execution miss on AI capabilities", "China regulatory pressure", "Antitrust action on App Store"],
+        "entry_range": "$295-$308",
+        "exit_targets": ["$330 (T1, +10%)", "$360 (T2, +18%)"],
+        "stop_loss": "$278",
+        "probability_weighted_upside": "+13%",
+        "downside_estimate": "-9%",
+        "conviction": 7,
+        "risk_score": 5,
+        "analyst_lead": "Sentiment & Narrative Analyst",
+        "supporting_analysts": ["Fundamental Equity Analyst", "Quantitative Momentum Analyst"],
+        "position_size_pct": 6,
+        "status": "NEW"
+      }
+    ],
+    "long_term": [
+      {
+        "id": "LT_005",
+        "ticker": "AVGO",
+        "company": "Broadcom Inc.",
+        "category": "Long-Term Investment",
+        "horizon": "12-18 months",
+        "thesis": "Broadcom is the custom ASIC infrastructure layer for the AI inference ecosystem. Google TPUs, Meta MTIA, Apple future AI chips — all designed with Broadcom. Inference workloads growing 10x faster than training. Q2 FY2026 earnings ~June 3-5 expected to show 28%+ revenue growth. VMware integration adds $20B+ high-margin revenue stream. Entry trigger updated from watchlist $200-220 to current $440-460.",
+        "bull_case": "Custom ASIC revenue grows to $25B by FY2027. Broadcom becomes essential middleware between chip designers and AI workloads. PT toward $600-700.",
+        "bear_case": "Hyperscalers build in-house ASIC capability. VMware integration costs bite margins. Valuation at ~28x forward expensive. Design win timing lumpy.",
+        "catalysts": ["Q2 FY2026 earnings June 3-5 2026", "AI inference partnership announcements", "Apple iPhone 17 ASIC confirmation", "FY2027 guidance raise"],
+        "risks": ["Customer ASIC in-sourcing", "VMware margin pressure", "Valuation compression", "Lumpy design win revenue"],
+        "entry_range": "$440-$460",
+        "exit_targets": ["$520 (T1, +13%)", "$600 (T2, +31%)"],
+        "stop_loss": "$405",
+        "probability_weighted_upside": "+22%",
+        "downside_estimate": "-12%",
+        "conviction": 8,
+        "risk_score": 5,
+        "analyst_lead": "Fundamental Equity Analyst",
+        "supporting_analysts": ["Quantitative Momentum Analyst", "Sentiment & Narrative Analyst"],
+        "position_size_pct": 8,
+        "status": "NEW",
+        "note": "Upgraded from watchlist. Entry trigger revised from original $200-220 to current $440-460."
+      }
+    ],
+    "high_risk_asymmetric": [
+      {
+        "id": "HR_004",
+        "ticker": "SMCI",
+        "company": "Super Micro Computer",
+        "category": "High-Risk Asymmetric",
+        "horizon": "2-9 months",
+        "thesis": "SMCI is the fastest AI rack deployer worldwide. Q3 FY2026 revenue $10.24B (+123% YoY). Regulatory overhang (Hindenburg-era accounting concerns) created a discount vs. peers. If compliance resolves and Blackwell liquid-cooling rack cycle hits at scale, SMCI could double.",
+        "bull_case": "Liquid cooling mandatory for next-gen GPU density (100kW+ per rack). Regulatory overhang clears — multiple re-rates from ~10x to 18x forward. Revenue could hit $60B+ FY2027.",
+        "bear_case": "Analyst consensus PT $37 below current price $46. Regulatory issues resurface. Commodity assembler with thin margins. NVDA vertical integration risk.",
+        "catalysts": ["SEC filing compliance resolution", "Blackwell rack deployment announcements", "Q4 FY2026 earnings August 2026", "Hyperscaler purchase order disclosures"],
+        "risks": ["Regulatory/accounting re-emergence", "Analyst consensus below market price", "Thin margins commoditized business", "NVDA vertical integration"],
+        "entry_range": "$42-$47",
+        "exit_targets": ["$65 (T1, +40%)", "$90 (T2, +90%)"],
+        "stop_loss": "$35",
+        "probability_weighted_upside": "+55%",
+        "downside_estimate": "-35%",
+        "conviction": 5,
+        "risk_score": 8,
+        "analyst_lead": "High-Risk Opportunity Hunter",
+        "supporting_analysts": ["Fundamental Equity Analyst", "Risk Manager"],
+        "position_size_pct": 3,
+        "status": "VETOED_WATCHLIST",
+        "risk_manager_veto": "AI sector concentration at ~38%, above 35% hard limit. SMCI initiation deferred until concentration drops. Watchlist status — initiate only after one AI position closes."
+      }
+    ]
+  },
+  "portfolio_allocation": {
+    "short_term_trades": {"allocation_pct": 18, "names": ["AMAT", "AAPL (new)"]},
+    "long_term_core": {"allocation_pct": 50, "names": ["NVDA", "PLTR", "LMT", "AVGO (new)"]},
+    "high_risk_asymmetric": {"allocation_pct": 5, "names": ["KTOS", "MMND"]},
+    "cash_reserve": {"allocation_pct": 27, "reason": "June seasonality, Iran resolution dynamics, SMCI concentration veto, WWDC reaction dry powder"}
+  },
+  "watchlist": [
+    {"ticker": "SMCI", "company": "Super Micro Computer", "reason": "HR_004 — initiate when AI sector concentration clears 35% limit. Entry $42-47."},
+    {"ticker": "ARM", "company": "Arm Holdings", "reason": "At $353 after 3x+ run in 2026 (NVDA RTX Spark catalyst). Pullback to $320-330 preferred entry."},
+    {"ticker": "RTX", "company": "RTX Corporation", "reason": "Iran ceasefire = near-term pressure. Watch for entry at $120-125 range."},
+    {"ticker": "GD", "company": "General Dynamics", "reason": "Just closed T2. Watch for peace-deal-dip re-entry at $310-320."},
+    {"ticker": "CNC", "company": "Centene Corp", "reason": "Medicaid MCO trough recovery thesis. Wait for Q2 evidence of earnings inflection."},
+    {"ticker": "MU", "company": "Micron Technology", "reason": "Closed T2. Now at ~$964. Too extended for new entry. Q3 earnings June 24 key. Watch for 15-20% pullback to $800+ range."}
+  ],
+  "stocks_to_avoid": [
+    {"ticker": "Consumer Staples broadly", "reason": "Unchanged. Margin pressure, K-shaped consumer."},
+    {"ticker": "Homebuilders (XHB)", "reason": "Unchanged. Rate sensitivity + affordability crisis."},
+    {"ticker": "Pure-play EV/Clean Energy", "reason": "Unchanged. Policy uncertainty, IRA rollbacks."},
+    {"ticker": "Pre-revenue AI names", "reason": "Unchanged. Valuation rationalization ongoing."},
+    {"ticker": "AMD", "reason": "NEW ADDITION. Up 130% YTD. Analyst consensus PT now below current price at $516. Momentum appears exhausted without fresh catalyst. Remove if AMD corrects to $400 range."}
+  ],
+  "cio_rulings": [
+    {
+      "ruling": "NVDA T2 target raised to $300 (from $225). T1 level $175 becomes new hard stop.",
+      "rationale": "Blackwell/robotics thesis extends well beyond original 12-24mo T2. Macro and fundamental backdrop supports continuation.",
+      "date": "2026-06-01"
+    },
+    {
+      "ruling": "Rolling-stop protocol to be formalized in SCAN_003 for mega-cycle positions (HBM, AI infrastructure).",
+      "rationale": "MU and VRT exits at T2 while stocks ran 5-10x beyond targets indicates systematic improvement needed.",
+      "date": "2026-06-01"
+    },
+    {
+      "ruling": "MMND: Sell 50% at T2 ($25), hold remainder for $35+ FDA catalyst.",
+      "rationale": "Phase 3 positive — binary risk has partially resolved. Prudent to lock gains while maintaining upside exposure.",
+      "date": "2026-06-01"
+    }
+  ]
+}

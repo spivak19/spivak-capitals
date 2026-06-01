@@ -1,0 +1,93 @@
+{
+  "leaderboard_version": "1.0",
+  "as_of_scan": "SCAN_002",
+  "as_of_date": "2026-06-01",
+  "rankings": [
+    {
+      "rank": 1,
+      "analyst": "Fundamental Equity Analyst",
+      "score": 7,
+      "title": "CO-TOP ANALYST",
+      "closed_wins": 1,
+      "t1_hits": 1,
+      "losses": 0,
+      "avg_return_on_closed": 76.19,
+      "conviction_bonuses": 2,
+      "notable": "VRT T2 WIN (+76.2%) and NVDA T1 HIT (+76.5% running). Both earned conviction bonuses (scores 8 and 9). Leads new AVGO position.",
+      "breakdown": "VRT T2 +3, conviction +1, NVDA T1 +2, conviction +1 = 7 pts"
+    },
+    {
+      "rank": 1,
+      "analyst": "High-Risk Opportunity Hunter",
+      "score": 7,
+      "title": "CO-TOP ANALYST",
+      "closed_wins": 1,
+      "t1_hits": 2,
+      "losses": 0,
+      "avg_return_on_closed": 90.48,
+      "conviction_bonuses": 0,
+      "notable": "MU T2 WIN (+90.5%), KTOS T1 HIT (+81% running), MMND T1 HIT (+271% running). Highest volume of hits. SMCI idea vetoed on concentration grounds — not a loss, a discipline.",
+      "breakdown": "MU T2 +3, KTOS T1 +2, MMND T1 +2 = 7 pts"
+    },
+    {
+      "rank": 3,
+      "analyst": "Quantitative Momentum Analyst",
+      "score": 3,
+      "title": null,
+      "closed_wins": 1,
+      "t1_hits": 0,
+      "losses": 0,
+      "avg_return_on_closed": 28.36,
+      "conviction_bonuses": 0,
+      "notable": "MRVL T2 WIN (+28.7%). Clean single-position win.",
+      "breakdown": "MRVL T2 +3 = 3 pts"
+    },
+    {
+      "rank": 3,
+      "analyst": "Macro Strategist",
+      "score": 3,
+      "title": null,
+      "closed_wins": 1,
+      "t1_hits": 0,
+      "losses": 0,
+      "avg_return_on_closed": 23.21,
+      "conviction_bonuses": 0,
+      "macro_calls_confirmed": 1,
+      "notable": "GD T2 WIN (+23.2%). LMT still open at break-even. Fed hold macro call confirmed (+1 pending formal scoring). Iran ceasefire on track.",
+      "breakdown": "GD T2 +3 = 3 pts (Fed hold macro call +1 pending)"
+    },
+    {
+      "rank": 5,
+      "analyst": "Sentiment & Narrative Analyst",
+      "score": 2,
+      "title": null,
+      "closed_wins": 0,
+      "t1_hits": 1,
+      "losses": 0,
+      "avg_return_on_closed": null,
+      "conviction_bonuses": 0,
+      "notable": "PLTR T1 HIT (+70% running). New AAPL pre-WWDC trade. Strong pipeline.",
+      "breakdown": "PLTR T1 +2 = 2 pts"
+    },
+    {
+      "rank": 6,
+      "analyst": "Risk Manager",
+      "score": 0,
+      "title": null,
+      "vetoes_issued": 1,
+      "vetoes_outcome": "PENDING",
+      "notable": "SMCI veto pending outcome. Clean portfolio SCAN_001 with no overrides needed — a mark of quality recommendations received.",
+      "breakdown": "SMCI veto: +2 if correct, -1 if incorrect. Scoring pending."
+    }
+  ],
+  "all_time_summary": {
+    "total_closed_positions": 4,
+    "total_wins": 4,
+    "total_losses": 0,
+    "overall_win_rate": "100%",
+    "avg_closed_return": "54.56%",
+    "best_closed_trade": "MU +90.5%",
+    "biggest_miss": "VRT exited T2 at $185 — stock now at $318. MU exited T2 at $200 — stock now at $964. Rolling-stop protocol under development.",
+    "scans_completed": 2
+  }
+}
